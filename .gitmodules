@@ -1,0 +1,15 @@
+[submodule "image_analysis_on_flutter_side_1"]
+	path = image_analysis_on_flutter_side_1
+	url = ./image_analysis_on_flutter_side_1/
+[submodule "ocr_scan_text_modified"]
+	path = ocr_scan_text_modified
+	url = ./ocr_scan_text_modified/
+[submodule "sensor_testing"]
+	path = sensor_testing
+	url = ./sensor_testing/
+[submodule "flutter_scalable_ocr_modified/"]
+	path = flutter_scalable_ocr_modified/
+	url = ./flutter_scalable_ocr_modified//
+[submodule "flutter_internet_speed_test"]
+	path = flutter_internet_speed_test
+	url = ./flutter_internet_speed_test/
